@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/Solution Items/" />
+  <Project Path="ChargeControl.Core/ChargeControl.Core.csproj" />
+  <Project Path="ChargeControl.Infrastructure/ChargeControl.Infrastructure.csproj" />
+  <Project Path="ChargeControl/ChargeControl.Api.csproj" />
+</Solution>
